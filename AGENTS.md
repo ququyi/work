@@ -5,13 +5,13 @@ work：我的工作 skill 集合。所有 skill 放在根目录 `skills/` 下，
 ## 仓库结构
 
 - `skills/` — 所有 skill 的存放目录
-- `skills/git-sync-before-change/` — Git 仓库修改规范：改前拉取所有远程分支并对比差异，改后逐次提交推送
+- `skills/git-workflow/` — Git 仓库修改规范：改前拉取所有远程分支并对比差异，改后逐次提交推送
 - `README.md` — 仓库简介与 Skills 目录（随 skill 变更同步更新）
 - `LICENSE` — MIT 许可
 
 ## 必守规则：修改 Git 仓库前先同步
 
-任何 Git 仓库（包括本仓库）的文件或 Git 状态变更，都遵循 `skills/git-sync-before-change/SKILL.md`：
+任何 Git 仓库（包括本仓库）的文件或 Git 状态变更，都遵循 `skills/git-workflow/SKILL.md`：
 
 1. 修改前用 `git for-each-ref` 记录所有远程分支 SHA，执行 `git fetch --all --prune`，逐分支对比拉取前后的差异（忽略 `origin/HEAD` 这类符号引用）。
 2. 对照用户需求检查远端提交/diff 是否已经实现；已实现则停止并汇报，不要重复修改。

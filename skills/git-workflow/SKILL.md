@@ -1,5 +1,5 @@
 ---
-name: git-sync-before-change
+name: git-workflow
 description: |
   Use this skill when modifying any Git repository: before the change, fetch all remote branches of the repo, compare the before/after fetch differences, and check whether the remote changes already satisfy the user's request; during the change, commit and push each completed modification to the current branch. 当用户要求修改、新增、删除或格式化任何 Git 仓库里的文件，或说“改一下”“提交并推送”“更新仓库内容”等涉及 Git 仓库内容变更的任务时触发本 skill。仅阅读代码、查看 git 历史/状态、解释仓库内容而不做任何修改的请求不要使用本 skill；创建/合并 PR 这类 GitHub 远端操作也不属于本 skill。
 ---
