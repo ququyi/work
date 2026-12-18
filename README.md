@@ -2,7 +2,7 @@
 
 [![skills.sh](https://skills.sh/b/ququyi/work)](https://skills.sh/ququyi/work)
 
-我的工作 Skill 集合：把日常可复用的工作流沉淀成可安装的 Agent Skills，一个 skill 一个目录，持续补充。
+我的工作 Skill 集合：把日常可复用的工作流沉淀成可安装的 Agent Skills。
 
 ## 安装
 
@@ -21,23 +21,9 @@ git clone https://github.com/ququyi/work.git
 
 ## Skills
 
-| Skill | 做什么 | 何时用 | 位置 |
-|---|---|---|---|
-| [git-workflow](./skills/git-workflow/SKILL.md) | 修改 Git 仓库前拉取所有远程分支、对比拉取前后的差异并检查远端是否已满足需求；每完成一次修改就提交并推送到当前分支 | 改动任何 Git 仓库的文件或 Git 状态之前 | `skills/git-workflow/` |
-
-新 skill 会持续加入本表。
-
-## 仓库结构
-
-```text
-work/
-├── AGENTS.md                  # 维护本仓库的规则
-├── skills/
-│   └── git-workflow/
-│       └── SKILL.md           # 一个 skill 一个目录
-├── README.md
-└── LICENSE
-```
+| Skill | 作用 |
+|---|---|
+| [git-workflow](./skills/git-workflow/SKILL.md) | 规范 Git 仓库的修改流程：修改前同步远端并确认需求，修改后及时提交推送。 |
 
 ## 使用方式
 
