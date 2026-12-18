@@ -1,5 +1,7 @@
 # work
 
+[![skills.sh](https://skills.sh/b/ququyi/work)](https://skills.sh/ququyi/work)
+
 我的工作 Skill 集合：把日常可复用的工作流沉淀成可安装的 Agent Skills，一个 skill 一个目录，持续补充。
 
 ## 安装
