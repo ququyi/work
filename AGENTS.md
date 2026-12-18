@@ -5,7 +5,7 @@ work：我的工作 skill 集合。每个顶层 kebab-case 目录是一个独立
 ## 仓库结构
 
 - `git-sync-before-change/` — Git 仓库修改规范：改前拉取所有远程分支并对比差异，改后逐次提交推送
-- `README.md` — 仓库简介
+- `README.md` — 仓库简介与 Skills 目录（随 skill 变更同步更新）
 - `LICENSE` — MIT 许可
 
 ## 必守规则：修改 Git 仓库前先同步
@@ -26,6 +26,7 @@ work：我的工作 skill 集合。每个顶层 kebab-case 目录是一个独立
 ## 新增或修改 skill
 
 - 每个 skill 放在仓库根目录 `<skill-name>/SKILL.md`，目录名与 frontmatter `name` 一致（kebab-case，小写字母/数字/连字符，字母开头）。
+- 修改或新增 skill 后，同步更新根目录 `README.md`：`Skills` 表格里的名称、做什么、何时用、链接必须与 skill 一致；新增 skill 加一行，重命名或删除 skill 时同步改表格、安装说明和仓库结构。
 - `description` 写清 What + When + Near misses，并包含触发短语（如 `Use this skill when ...`）。
 - 正文只写执行规则：Procedure、Output contract、Failure handling 和 1-2 个真实例子；控制在 500 行内，大块背景放 `references/`。
 - 不建 README.md、CHANGELOG.md、install 脚本等多余文件；脚本用 Node.js（无第三方依赖），只用于确定性本地计算。
