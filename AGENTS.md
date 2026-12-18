@@ -1,16 +1,17 @@
 # AGENTS.md
 
-work：我的工作 skill 集合。每个顶层 kebab-case 目录是一个独立 skill，核心文件为 `SKILL.md`。
+work：我的工作 skill 集合。所有 skill 放在根目录 `skills/` 下，每个 kebab-case 目录是一个独立 skill，核心文件为 `SKILL.md`。
 
 ## 仓库结构
 
-- `git-sync-before-change/` — Git 仓库修改规范：改前拉取所有远程分支并对比差异，改后逐次提交推送
+- `skills/` — 所有 skill 的存放目录
+- `skills/git-sync-before-change/` — Git 仓库修改规范：改前拉取所有远程分支并对比差异，改后逐次提交推送
 - `README.md` — 仓库简介与 Skills 目录（随 skill 变更同步更新）
 - `LICENSE` — MIT 许可
 
 ## 必守规则：修改 Git 仓库前先同步
 
-任何 Git 仓库（包括本仓库）的文件或 Git 状态变更，都遵循 `git-sync-before-change/SKILL.md`：
+任何 Git 仓库（包括本仓库）的文件或 Git 状态变更，都遵循 `skills/git-sync-before-change/SKILL.md`：
 
 1. 修改前用 `git for-each-ref` 记录所有远程分支 SHA，执行 `git fetch --all --prune`，逐分支对比拉取前后的差异（忽略 `origin/HEAD` 这类符号引用）。
 2. 对照用户需求检查远端提交/diff 是否已经实现；已实现则停止并汇报，不要重复修改。
@@ -25,7 +26,7 @@ work：我的工作 skill 集合。每个顶层 kebab-case 目录是一个独立
 
 ## 新增或修改 skill
 
-- 每个 skill 放在仓库根目录 `<skill-name>/SKILL.md`，目录名与 frontmatter `name` 一致（kebab-case，小写字母/数字/连字符，字母开头）。
+- 每个 skill 放在根目录 `skills/<skill-name>/SKILL.md`，目录名与 frontmatter `name` 一致（kebab-case，小写字母/数字/连字符，字母开头）。
 - 修改或新增 skill 后，同步更新根目录 `README.md`：`Skills` 表格里的名称、做什么、何时用、链接必须与 skill 一致；新增 skill 加一行，重命名或删除 skill 时同步改表格、安装说明和仓库结构。
 - `description` 写清 What + When + Near misses，并包含触发短语（如 `Use this skill when ...`）。
 - 正文只写执行规则：Procedure、Output contract、Failure handling 和 1-2 个真实例子；控制在 500 行内，大块背景放 `references/`。

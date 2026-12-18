@@ -23,7 +23,7 @@ git clone https://github.com/ququyi/work.git
 
 | Skill | 做什么 | 何时用 | 位置 |
 |---|---|---|---|
-| [git-sync-before-change](./git-sync-before-change/SKILL.md) | 修改 Git 仓库前拉取所有远程分支、对比拉取前后的差异并检查远端是否已满足需求；每完成一次修改就提交并推送到当前分支 | 改动任何 Git 仓库的文件或 Git 状态之前 | `git-sync-before-change/` |
+| [git-sync-before-change](./skills/git-sync-before-change/SKILL.md) | 修改 Git 仓库前拉取所有远程分支、对比拉取前后的差异并检查远端是否已满足需求；每完成一次修改就提交并推送到当前分支 | 改动任何 Git 仓库的文件或 Git 状态之前 | `skills/git-sync-before-change/` |
 
 新 skill 会持续加入本表。
 
@@ -32,8 +32,9 @@ git clone https://github.com/ququyi/work.git
 ```text
 work/
 ├── AGENTS.md                  # 维护本仓库的规则
-├── git-sync-before-change/
-│   └── SKILL.md               # 一个 skill 一个目录
+├── skills/
+│   └── git-sync-before-change/
+│       └── SKILL.md           # 一个 skill 一个目录
 ├── README.md
 └── LICENSE
 ```
@@ -46,7 +47,7 @@ work/
 
 ## 新增与维护
 
-- 每个 skill 放在 `<skill-name>/SKILL.md`，目录名与 frontmatter 的 `name` 一致。
+- 每个 skill 放在 `skills/<skill-name>/SKILL.md`，目录名与 frontmatter 的 `name` 一致。
 - 新增或修改 skill 遵循 [AGENTS.md](./AGENTS.md)，并同步更新上方 Skills 表。
 - 本仓库自身的任何修改同样遵循 `git-sync-before-change`：改前先 fetch 对比，改后即时提交推送。
 
