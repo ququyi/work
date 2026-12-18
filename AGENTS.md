@@ -1,6 +1,6 @@
 # AGENTS.md
 
-work-skills：我的工作 skill 集合。每个顶层 kebab-case 目录是一个独立 skill，核心文件为 `SKILL.md`。
+work：我的工作 skill 集合。每个顶层 kebab-case 目录是一个独立 skill，核心文件为 `SKILL.md`。
 
 ## 仓库结构
 
